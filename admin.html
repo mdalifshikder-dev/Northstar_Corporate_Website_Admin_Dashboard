@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Northstar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">N</span
+        ><span>NORTHSTAR<small>ADMIN CONSOLE</small></span></a
+      >
+      <div class="side-label">WORKSPACE</div>
+      <a class="side-link active" href="#overview">▦ <span>Overview</span></a
+      ><a class="side-link" href="#messages"
+        >✉ <span>Messages</span><b id="messageBadge">0</b></a
+      ><a class="side-link" href="#content">▤ <span>Site content</span></a>
+      <div class="side-bottom">
+        <a href="index.html">↗ View website</a><small>ADMIN DEMO · V1.0</small>
+      </div>
+    </aside>
+    <main class="dashboard">
+      <header class="topbar">
+        <div><span class="crumb">Workspace /</span> Overview</div>
+        <div class="admin-user">
+          <span class="avatar">A</span
+          ><span>Administrator<small>Demo account</small></span>
+        </div>
+      </header>
+      <section id="overview">
+        <div class="welcome">
+          <div>
+            <p class="eyebrow">MONDAY OVERVIEW</p>
+            <h1>Good to see you.</h1>
+            <p>Here’s what’s happening with your corporate website.</p>
+          </div>
+          <a class="view-site" href="index.html" target="_blank"
+            >View live site ↗</a
+          >
+        </div>
+        <div class="stats">
+          <article>
+            <span class="stat-icon">◉</span><small>WEBSITE STATUS</small
+            ><strong>Active</strong><em>Frontend demo</em>
+          </article>
+          <article>
+            <span class="stat-icon">✉</span><small>INBOX MESSAGES</small
+            ><strong id="totalMessages">0</strong
+            ><em>Contact form submissions</em>
+          </article>
+          <article>
+            <span class="stat-icon">▤</span><small>CONTENT SECTIONS</small
+            ><strong>5</strong><em>Core website sections</em>
+          </article>
+        </div>
+        <div class="panel" id="messages">
+          <div class="panel-head">
+            <div>
+              <h2>Recent messages</h2>
+              <p>Messages submitted through the website contact form.</p>
+            </div>
+            <button class="subtle-btn" id="refreshMessages">Refresh ↻</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>CONTACT</th>
+                  <th>MESSAGE</th>
+                  <th>RECEIVED</th>
+                  <th>STATUS</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="messageRows">
+                <tr>
+                  <td colspan="5" class="empty">
+                    No messages yet. Submit the contact form on your website to
+                    test this area.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel content-panel" id="content">
+          <div class="panel-head">
+            <div>
+              <h2>Website content</h2>
+              <p>Quick reference for the editable demo content.</p>
+            </div>
+            <span class="pill">LOCAL DEMO</span>
+          </div>
+          <div class="content-list">
+            <div>
+              <span>01</span><b>Company overview</b
+              ><small>Northstar Business Group</small>
+            </div>
+            <div>
+              <span>02</span><b>Services</b
+              ><small>Strategy · Digital · Growth</small>
+            </div>
+            <div>
+              <span>03</span><b>Selected work</b
+              ><small>2 sample project cards</small>
+            </div>
+            <div>
+              <span>04</span><b>Contact details</b
+              ><small>Sample email and phone — update before launch</small>
+            </div>
+          </div>
+        </div>
+        <div class="notice">
+          <b>Important:</b> This is a frontend demonstration dashboard. Data is
+          stored in the current browser using localStorage. It does not include
+          secure login, a database, or a production backend.
+        </div>
+      </section>
+      <footer>
+        © <span id="year"></span> Northstar Business Group
+        <span>Built for demonstration</span>
+      </footer>
+    </main>
+    <script src="admin.js"></script>
+  </body>
+</html>
